@@ -1,0 +1,2624 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Básico -->
+  <title>Auxilios Eandi | Auxilio Vehicular, Grúas y Traslados en Córdoba</title>
+  <meta name="description" content="Auxilios Eandi: servicio profesional de auxilio vehicular, grúas, asistencia en ruta y traslado de vehículos en Córdoba Capital, Interior y otras provincias. Contactanos por WhatsApp.">
+  <meta name="keywords" content="auxilio vehicular Córdoba, grúas Córdoba, traslado de vehículos, asistencia en ruta, Auxilios Eandi, remolque Córdoba">
+  <meta name="author" content="Auxilios Eandi">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Auxilios Eandi | Tu tranquilidad, nuestra prioridad">
+  <meta property="og:description" content="Servicios de auxilio vehicular, grúa, asistencia y traslado en Córdoba Capital, Interior y traslados coordinados a otras provincias.">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Tipografías Google Fonts: Plus Jakarta Sans + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. VARIABLES DE IDENTIDAD REAL (ROJO, NEGRO CARBÓN Y BLANCO)
+       ========================================================================== */
+    :root {
+      --brand-red: #DC2626;
+      --brand-red-hover: #B91C1C;
+      --brand-red-soft: rgba(220, 38, 38, 0.12);
+      --brand-dark: #0B0E14;
+      --brand-dark-elevated: #141923;
+      --brand-dark-card: #1A202C;
+      --brand-white: #FFFFFF;
+      --bg-light: #F8FAFC;
+      --bg-subtle: #F1F5F9;
+      --text-primary: #0F172A;
+      --text-secondary: #475569;
+      --text-muted: #64748B;
+      --border-light: #E2E8F0;
+      --border-dark: rgba(255, 255, 255, 0.1);
+      --whatsapp-green: #25D366;
+      --whatsapp-hover: #1EBE57;
+
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-heading: 'Plus Jakarta Sans', 'Inter', sans-serif;
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 2px 10px rgba(11, 14, 20, 0.06);
+      --shadow-md: 0 12px 32px rgba(11, 14, 20, 0.12);
+      --shadow-lg: 0 24px 50px rgba(0, 0, 0, 0.35);
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+      --header-height: 80px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      background-color: var(--brand-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ==========================================================================
+       2. COMPONENTES REUTILIZABLES
+       ========================================================================== */
+    .section {
+      padding: 92px 0;
+      position: relative;
+    }
+
+    .section-light {
+      background-color: var(--bg-light);
+    }
+
+    .section-dark {
+      background-color: var(--brand-dark);
+      color: var(--brand-white);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 56px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--brand-red);
+      background-color: var(--brand-red-soft);
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+
+    .section-dark .section-tag {
+      background-color: rgba(220, 38, 38, 0.2);
+      color: #FCA5A5;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 4vw, 2.65rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      color: var(--text-primary);
+    }
+
+    .section-dark .section-title {
+      color: var(--brand-white);
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    .section-dark .section-subtitle {
+      color: #CBD5E1;
+    }
+
+    /* Botones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: 0.02em;
+      transition: var(--transition);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .btn svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary {
+      background-color: var(--brand-red);
+      color: var(--brand-white);
+      box-shadow: 0 8px 22px rgba(220, 38, 38, 0.35);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--brand-red-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(185, 28, 28, 0.45);
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: var(--brand-white);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(6px);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--brand-white);
+      color: var(--brand-dark);
+      border-color: var(--brand-white);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background-color: transparent;
+      color: var(--brand-dark);
+      border: 1.5px solid var(--brand-dark);
+      padding: 11px 18px;
+      font-size: 0.88rem;
+      width: 100%;
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--brand-red);
+      border-color: var(--brand-red);
+      color: var(--brand-white);
+    }
+
+    .btn-whatsapp-lg {
+      background-color: var(--whatsapp-green);
+      color: var(--brand-white);
+      padding: 18px 36px;
+      font-size: 1.05rem;
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.35);
+    }
+
+    .btn-whatsapp-lg:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 14px 36px rgba(37, 211, 102, 0.45);
+    }
+
+    /* Animación al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       3. HEADER FIJO Y LOGOTIPO VECTORIAL OFICIAL (SVG LIMPIO)
+       ========================================================================== */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--header-height);
+      z-index: 1000;
+      background-color: rgba(11, 14, 20, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      transition: var(--transition);
+    }
+
+    .header.scrolled {
+      background-color: rgba(11, 14, 20, 0.98);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+      border-bottom-color: rgba(220, 38, 38, 0.35);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .brand-svg-nav {
+      height: 52px;
+      width: auto;
+      display: block;
+    }
+
+    /* Menú Desktop */
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-link {
+      color: #E2E8F0;
+      font-size: 0.9rem;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 0;
+      transition: var(--transition);
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--brand-red);
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--brand-white);
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      font-size: 0.85rem;
+    }
+
+    /* Botón Hamburguesa Móvil */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      padding: 9px;
+      border-radius: var(--radius-sm);
+      background-color: rgba(255, 255, 255, 0.08);
+      z-index: 1002;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 2.5px;
+      background-color: var(--brand-white);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+      transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+      transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+    /* ==========================================================================
+       4. SECCIÓN 1: HERO DIVIDIDO EN 2 COLUMNAS (ADAPTADO A FOTO VERTICAL 3:4)
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(var(--header-height) + 36px);
+      padding-bottom: 72px;
+      background: radial-gradient(circle at 80% 30%, #1F1216 0%, #0B0E14 55%, #07090D 100%);
+      overflow: hidden;
+    }
+
+    /* Textura sutil de fondo oscuro */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-accent-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--brand-red) 0%, #7F1D1D 50%, var(--brand-dark) 100%);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      background-color: rgba(220, 38, 38, 0.16);
+      border: 1px solid rgba(220, 38, 38, 0.45);
+      border-radius: 50px;
+      color: #FCA5A5;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--brand-red);
+      box-shadow: 0 0 10px var(--brand-red);
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4.8vw, 3.65rem);
+      font-weight: 800;
+      color: var(--brand-white);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--brand-red);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.02rem, 1.8vw, 1.2rem);
+      color: #CBD5E1;
+      max-width: 580px;
+      margin-bottom: 34px;
+      line-height: 1.65;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .hero-meta {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #CBD5E1;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .hero-meta-item svg {
+      width: 19px;
+      height: 19px;
+      color: var(--brand-red);
+      flex-shrink: 0;
+    }
+
+    /* Tarjeta Fotográfica Vertical 3:4 en Hero */
+    .hero-media {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-photo-card {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(220, 38, 38, 0.55);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.65), 0 0 0 6px rgba(255, 255, 255, 0.04);
+      background-color: var(--brand-dark-elevated);
+    }
+
+    .hero-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .hero-photo-tag {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      background: rgba(11, 14, 20, 0.86);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-left: 4px solid var(--brand-red);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      color: var(--brand-white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .hero-photo-tag strong {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .hero-photo-tag span {
+      font-size: 0.78rem;
+      color: #CBD5E1;
+    }
+
+    /* ==========================================================================
+       5. SECCIÓN 2: PRESENTACIÓN DE LA EMPRESA (SOMOS AUXILIOS EANDI)
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-photo-frame {
+      width: 100%;
+      max-width: 430px;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-light);
+      background-color: var(--brand-dark-elevated);
+      position: relative;
+    }
+
+    .about-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .about-logo-badge {
+      position: absolute;
+      bottom: 18px;
+      right: 18px;
+      background-color: rgba(11, 14, 20, 0.92);
+      backdrop-filter: blur(8px);
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(220, 38, 38, 0.45);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .about-text p {
+      color: var(--text-secondary);
+      font-size: 1.04rem;
+      margin-bottom: 18px;
+      line-height: 1.75;
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .pillar-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 16px;
+      background-color: var(--bg-light);
+      border-radius: var(--radius-sm);
+      border-left: 3px solid var(--brand-red);
+    }
+
+    .pillar-item svg {
+      width: 20px;
+      height: 20px;
+      color: var(--brand-red);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .pillar-item strong {
+      display: block;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .pillar-item span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       6. SECCIÓN 3: NUESTROS SERVICIOS (8 TARJETAS CON PROPORCIÓN 4 / 4.2)
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background-color: var(--brand-white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(220, 38, 38, 0.45);
+    }
+
+    .service-img-wrap {
+      position: relative;
+      aspect-ratio: 4 / 4.2;
+      overflow: hidden;
+      background-color: var(--brand-dark-elevated);
+    }
+
+    .service-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .service-card:hover .service-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .service-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .service-title {
+      font-family: var(--font-heading);
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      flex-grow: 1;
+      line-height: 1.55;
+    }
+
+    .service-note {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--brand-red);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       7. SECCIÓN 4: ¿POR QUÉ ELEGIRNOS?
+       ========================================================================== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      background-color: var(--brand-dark-elevated);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-md);
+      padding: 28px 20px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--brand-red);
+      background-color: var(--brand-dark-card);
+    }
+
+    .feature-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 18px;
+      border-radius: 14px;
+      background-color: rgba(220, 38, 38, 0.16);
+      color: var(--brand-red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .feature-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .feature-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.02rem;
+      color: var(--brand-white);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .feature-card p {
+      font-size: 0.88rem;
+      color: #CBD5E1;
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       8. SECCIÓN 5: ZONAS DE COBERTURA
+       ========================================================================== */
+    .coverage-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .coverage-map-box {
+      background-color: var(--brand-dark);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .coverage-map-box svg {
+      width: 100%;
+      max-width: 340px;
+      height: auto;
+    }
+
+    .map-caption {
+      margin-top: 16px;
+      font-size: 0.85rem;
+      color: #94A3B8;
+      text-align: center;
+    }
+
+    .coverage-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .coverage-card {
+      background-color: var(--brand-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .coverage-card:hover {
+      border-color: var(--brand-red);
+      transform: translateX(4px);
+    }
+
+    .coverage-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--brand-red-soft);
+      color: var(--brand-red);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .coverage-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .coverage-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .coverage-card p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       9. SECCIÓN 6: NUESTROS TRABAJOS (GALERÍA VERTICAL 3:4 + LIGHTBOX)
+       ========================================================================== */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-item {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+      background-color: var(--brand-dark-elevated);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(11, 14, 20, 0.9) 0%, rgba(11, 14, 20, 0.2) 55%, transparent 100%);
+      opacity: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+      transition: var(--transition);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.06);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-caption {
+      color: var(--brand-white);
+      font-weight: 700;
+      font-size: 0.94rem;
+      line-height: 1.35;
+    }
+
+    .gallery-zoom-hint {
+      font-size: 0.78rem;
+      color: #FCA5A5;
+      margin-top: 6px;
+      font-weight: 600;
+    }
+
+    .gallery-note {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: rgba(7, 9, 13, 0.95);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .lightbox.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 900px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lightbox-img {
+      max-height: 78vh;
+      max-width: 100%;
+      border-radius: var(--radius-md);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      object-fit: contain;
+    }
+
+    .lightbox-caption {
+      color: var(--brand-white);
+      margin-top: 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next {
+      position: fixed;
+      background-color: rgba(255, 255, 255, 0.12);
+      color: var(--brand-white);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+      z-index: 2005;
+    }
+
+    .lightbox-close:hover,
+    .lightbox-prev:hover,
+    .lightbox-next:hover {
+      background-color: var(--brand-red);
+    }
+
+    .lightbox-close {
+      top: 24px;
+      right: 24px;
+    }
+
+    .lightbox-prev {
+      left: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .lightbox-next {
+      right: 24px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    /* ==========================================================================
+       10. SECCIÓN 7: HORARIOS Y ATENCIÓN
+       ========================================================================== */
+    .hours-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .hours-card {
+      background-color: var(--brand-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 32px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .hours-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background-color: rgba(11, 14, 20, 0.06);
+      color: var(--brand-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .hours-icon.accent {
+      background-color: var(--brand-red-soft);
+      color: var(--brand-red);
+    }
+
+    .hours-card h3 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .hours-card p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .editable-badge {
+      display: inline-block;
+      background-color: #FEF2F2;
+      color: var(--brand-red);
+      border: 1px dashed var(--brand-red);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-top: auto;
+    }
+
+    .phone-highlight {
+      font-family: var(--font-heading);
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .phone-highlight:hover {
+      color: var(--brand-red);
+    }
+
+    /* ==========================================================================
+       11. SECCIÓN 8: PREGUNTAS FRECUENTES (ACORDEÓN)
+       ========================================================================== */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background-color: var(--brand-white);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item.active {
+      border-color: var(--brand-red);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: color 0.25s ease;
+    }
+
+    .faq-item.active .faq-question {
+      color: var(--brand-red);
+    }
+
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(180deg);
+      background-color: var(--brand-red);
+      color: var(--brand-white);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+
+    .faq-answer-inner {
+      padding: 0 24px 22px;
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    /* ==========================================================================
+       12. SECCIÓN 9: CONTACTO FINAL
+       ========================================================================== */
+    .cta-section {
+      background: linear-gradient(135deg, #0B0E14 0%, #1C1115 100%);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: 96px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 380px;
+      height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(220, 38, 38, 0.22) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-box {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .cta-box h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.9rem, 4.2vw, 2.8rem);
+      font-weight: 800;
+      color: var(--brand-white);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .cta-box p {
+      font-size: 1.12rem;
+      color: #CBD5E1;
+      margin-bottom: 36px;
+      line-height: 1.65;
+    }
+
+    .cta-contact-info {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px;
+      color: #94A3B8;
+      font-size: 0.95rem;
+    }
+
+    .cta-contact-info strong {
+      color: var(--brand-white);
+    }
+
+    /* ==========================================================================
+       13. SECCIÓN 10: FOOTER
+       ========================================================================== */
+    .footer {
+      background-color: #07090D;
+      color: #CBD5E1;
+      padding: 68px 0 28px;
+      border-top: 3px solid var(--brand-red);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-desc {
+      margin-top: 16px;
+      font-size: 0.92rem;
+      color: #94A3B8;
+      line-height: 1.65;
+      max-width: 320px;
+    }
+
+    .footer-title {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--brand-white);
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .footer-links a {
+      font-size: 0.92rem;
+      color: #94A3B8;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--brand-red);
+    }
+
+    .footer-info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: #94A3B8;
+    }
+
+    .footer-info-item svg {
+      width: 18px;
+      height: 18px;
+      color: var(--brand-red);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #64748B;
+    }
+
+    /* ==========================================================================
+       14. BOTÓN FLOTANTE DE WHATSAPP
+       ========================================================================== */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 1500;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--whatsapp-green);
+      color: var(--brand-white);
+      padding: 13px 20px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.42);
+      transition: var(--transition);
+    }
+
+    .whatsapp-float svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.55);
+    }
+
+    /* ==========================================================================
+       15. DISEÑO RESPONSIVE
+       ========================================================================== */
+    @media (max-width: 1100px) {
+      .services-grid,
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      .nav-menu {
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        background-color: var(--brand-dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 24px 20px 32px;
+        gap: 14px;
+        border-bottom: 2px solid var(--brand-red);
+        transform: translateY(-130%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.35s ease;
+        box-shadow: 0 16px 35px rgba(0, 0, 0, 0.55);
+      }
+
+      .nav-menu.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .nav-link {
+        font-size: 1.05rem;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .nav-cta {
+        margin-top: 8px;
+        width: 100%;
+        padding: 14px;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .coverage-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-photo-card {
+        max-width: 360px;
+      }
+
+      .hours-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .section {
+        padding: 68px 0;
+      }
+
+      .about-pillars {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .features-grid,
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .whatsapp-float span {
+        display: none;
+      }
+
+      .whatsapp-float {
+        padding: 15px;
+        border-radius: 50%;
+        bottom: 18px;
+        right: 18px;
+      }
+
+      .lightbox-prev {
+        left: 10px;
+      }
+
+      .lightbox-next {
+        right: 10px;
+      }
+
+      .lightbox-close {
+        top: 14px;
+        right: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       HEADER FIJO CON LOGOTIPO VECTORIAL OFICIAL EA AUXILIOS EANDI
+       ======================================================================== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Auxilios Eandi - Inicio">
+        <!-- Logotipo Vectorial Oficial Transparente (E roja plataforma + A blanca + ruedas + AUXILIOS EANDI) -->
+        <svg class="brand-svg-nav" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Auxilios Eandi">
+          <!-- Letra E roja redondeada y plataforma de plancha -->
+          <path d="M165 24 H116 C100 24 92 32 92 46 V64 C92 78 100 86 116 86 H268 V74 H118 C110 74 106 70 106 62 V59 H152 V48 H106 V46 C106 39 110 35 118 35 H165 Z" fill="#DC2626"/>
+          <!-- Letra A blanca puntiaguda emergiendo desde la plataforma -->
+          <path d="M134 74 L173 10 L212 74 H195 L173 36 L151 74 Z" fill="#FFFFFF"/>
+          <!-- Rueda delantera blanca con rayos oscuros -->
+          <g transform="translate(142, 86)">
+            <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+            <circle cx="0" cy="0" r="7.5" fill="#0B0E14"/>
+            <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+            <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+            <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+            <circle cx="0" cy="0" r="2.2" fill="#FFFFFF"/>
+          </g>
+          <!-- Rueda trasera blanca con rayos oscuros -->
+          <g transform="translate(236, 86)">
+            <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+            <circle cx="0" cy="0" r="7.5" fill="#0B0E14"/>
+            <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+            <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+            <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+            <circle cx="0" cy="0" r="2.2" fill="#FFFFFF"/>
+          </g>
+          <!-- Texto AUXILIOS EANDI en tipografía blanca gruesa y extendida -->
+          <text x="180" y="114" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif" font-weight="800" font-size="16.5" letter-spacing="3.5" text-anchor="middle">AUXILIOS EANDI</text>
+        </svg>
+      </a>
+
+      <!-- Menú de Navegación -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#cobertura" class="nav-link">Cobertura</a>
+        <a href="#trabajos" class="nav-link">Trabajos</a>
+        <a href="#horarios" class="nav-link">Horarios</a>
+        <a href="#faq" class="nav-link">Preguntas</a>
+        <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-primary nav-cta">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.508 2 2.025 6.483 2.025 12.006c0 1.763.46 3.485 1.334 5.002L2 22l5.127-1.344a9.957 9.957 0 0 0 4.904 1.288h.004c5.522 0 10.005-4.483 10.005-10.006S17.553 2 12.031 2zm5.826 14.122c-.247.694-1.434 1.331-1.988 1.412-.511.075-1.174.107-1.894-.122-.437-.139-1-.325-1.718-.635-3.021-1.304-4.994-4.346-5.145-4.547-.15-.201-1.227-1.633-1.227-3.115s.776-2.21 1.052-2.512c.276-.301.602-.377.803-.377s.401.002.577.011c.185.009.433-.07.677.516.251.602.853 2.083.928 2.234.075.151.125.327.025.527-.1.201-.151.326-.301.502-.15.176-.316.393-.452.527-.15.15-.307.313-.132.614.175.301.78 1.287 1.675 2.085 1.151 1.026 2.121 1.344 2.422 1.495.301.15.477.125.652-.075.176-.201.753-.878.953-1.18.201-.301.402-.251.678-.15.276.1 1.756.828 2.057.979.301.15.502.226.577.351.075.126.075.728-.172 1.422z"/></svg>
+          WhatsApp
+        </a>
+      </nav>
+
+      <!-- Botón Hamburguesa Móvil -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         SECCIÓN 1: PORTADA PRINCIPAL EN 2 COLUMNAS (HERO)
+         ====================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <!-- Columna Izquierda: Textos y Acciones -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            Auxilio Vehicular y Grúas en Córdoba
+          </div>
+
+          <h1>TU TRANQUILIDAD, <span>NUESTRA PRIORIDAD</span></h1>
+
+          <p class="hero-subtitle">
+            Servicios de auxilio, asistencia y traslado. Estamos preparados para ayudarte cuando más lo necesitás.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.508 2 2.025 6.483 2.025 12.006c0 1.763.46 3.485 1.334 5.002L2 22l5.127-1.344a9.957 9.957 0 0 0 4.904 1.288h.004c5.522 0 10.005-4.483 10.005-10.006S17.553 2 12.031 2zm5.826 14.122c-.247.694-1.434 1.331-1.988 1.412-.511.075-1.174.107-1.894-.122-.437-.139-1-.325-1.718-.635-3.021-1.304-4.994-4.346-5.145-4.547-.15-.201-1.227-1.633-1.227-3.115s.776-2.21 1.052-2.512c.276-.301.602-.377.803-.377s.401.002.577.011c.185.009.433-.07.677.516.251.602.853 2.083.928 2.234.075.151.125.327.025.527-.1.201-.151.326-.301.502-.15.176-.316.393-.452.527-.15.15-.307.313-.132.614.175.301.78 1.287 1.675 2.085 1.151 1.026 2.121 1.344 2.422 1.495.301.15.477.125.652-.075.176-.201.753-.878.953-1.18.201-.301.402-.251.678-.15.276.1 1.756.828 2.057.979.301.15.502.226.577.351.075.126.075.728-.172 1.422z"/></svg>
+              COMUNICATE POR WHATSAPP
+            </a>
+            <a href="#servicios" class="btn btn-secondary">
+              CONOCÉ NUESTROS SERVICIOS
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Córdoba Capital, Interior y traslados coordinados
+            </div>
+            <div class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Atención personalizada y responsable
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Tarjeta Fotográfica Vertical 3:4 -->
+        <div class="hero-media">
+          <div class="hero-photo-card">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.29.jpeg"
+              alt="Camión plancha de Auxilios Eandi trasladando un vehículo de noche en Córdoba"
+              data-fallback-title="Unidad Auxilios Eandi"
+              data-fallback-sub="Traslado seguro con plancha hidráulica"
+            >
+            <div class="hero-photo-tag">
+              <div>
+                <strong>AUXILIOS EANDI</strong>
+                <span>Unidad con plancha • Córdoba, Argentina</span>
+              </div>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-accent-bar"></div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 2: PRESENTACIÓN DE LA EMPRESA (SOMOS AUXILIOS EANDI)
+         ====================================================================== -->
+    <section class="section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          <!-- Columna Izquierda: Foto Vertical 3:4 del Equipo Uniformado -->
+          <div class="about-visual reveal">
+            <div class="about-photo-frame">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.41.15 (1).jpeg"
+                alt="Equipo de Auxilios Eandi con indumentaria oficial"
+                data-fallback-title="Equipo Auxilios Eandi"
+                data-fallback-sub="Compromiso y atención personalizada"
+              >
+              <div class="about-logo-badge">
+                <svg width="150" height="50" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M165 24 H116 C100 24 92 32 92 46 V64 C92 78 100 86 116 86 H268 V74 H118 C110 74 106 70 106 62 V59 H152 V48 H106 V46 C106 39 110 35 118 35 H165 Z" fill="#DC2626"/>
+                  <path d="M134 74 L173 10 L212 74 H195 L173 36 L151 74 Z" fill="#FFFFFF"/>
+                  <g transform="translate(142, 86)">
+                    <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+                    <circle cx="0" cy="0" r="7.5" fill="#0B0E14"/>
+                    <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+                    <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+                    <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+                  </g>
+                  <g transform="translate(236, 86)">
+                    <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+                    <circle cx="0" cy="0" r="7.5" fill="#0B0E14"/>
+                    <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+                    <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+                    <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+                  </g>
+                  <text x="180" y="114" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif" font-weight="800" font-size="16.5" letter-spacing="3.5" text-anchor="middle">AUXILIOS EANDI</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Derecha: Texto Institucional -->
+          <div class="about-text reveal">
+            <span class="section-tag">Quiénes somos</span>
+            <h2 class="section-title">SOMOS AUXILIOS EANDI</h2>
+            <p>
+              En <strong>Auxilios Eandi</strong> brindamos soluciones de auxilio vehicular, asistencia y traslado en Córdoba, con el foco puesto en responder de manera clara, segura y responsable ante cada necesidad.
+            </p>
+            <p>
+              Sabemos que un inconveniente con tu vehículo o la necesidad de coordinar un traslado requiere respaldo real. Por eso trabajamos con atención personalizada, evaluando cada situación para ofrecerte la mejor alternativa posible.
+            </p>
+
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <div>
+                  <strong>Compromiso real</strong>
+                  <span>Cuidamos tu vehículo en cada etapa del servicio.</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <div>
+                  <strong>Trato directo</strong>
+                  <span>Atención personalizada y coordinación clara por WhatsApp.</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <div>
+                  <strong>Profesionalismo</strong>
+                  <span>Responsabilidad operativa en cada traslado o asistencia.</span>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                <div>
+                  <strong>A tu medida</strong>
+                  <span>Soluciones adaptadas a particulares y empresas.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 3: NUESTROS SERVICIOS (8 TARJETAS VERTICALES 4/4.2)
+         ====================================================================== -->
+    <section class="section section-light" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Qué hacemos</span>
+          <h2 class="section-title">NUESTROS SERVICIOS</h2>
+          <p class="section-subtitle">
+            Brindamos asistencia y traslados pensados para resolver imprevistos o planificar el movimiento de tu vehículo con total tranquilidad.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Auxilio vehicular -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.31 (2).jpeg"
+                alt="Operario de Auxilios Eandi realizando auxilio vehicular"
+                loading="lazy"
+                style="object-position: center 35%;"
+                data-fallback-title="Auxilio vehicular"
+                data-fallback-sub="Asistencia ante imprevistos"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Auxilio vehicular</h3>
+              <p class="service-desc">Asistencia ante desperfectos mecánicos o imprevistos para ayudarte a resolver la situación de forma segura.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 2. Servicio de grúa -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.30 (1).jpeg"
+                alt="Camión plancha de Auxilios Eandi trasladando automóvil"
+                loading="lazy"
+                style="object-position: center 45%;"
+                data-fallback-title="Servicio de grúa"
+                data-fallback-sub="Remolque seguro con plancha"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Servicio de grúa</h3>
+              <p class="service-desc">Remolque y traslado seguro de vehículos inmovilizados hacia tu taller de confianza o domicilio.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 3. Traslado de automóviles -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.29.jpeg"
+                alt="Traslado nocturno de automóvil en unidad Auxilios Eandi"
+                loading="lazy"
+                style="object-position: center 50%;"
+                data-fallback-title="Traslado de automóviles"
+                data-fallback-sub="Autos particulares y sin rodar"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Traslado de automóviles</h3>
+              <p class="service-desc">Movimiento cuidado de autos particulares, vehículos sin rodar o recién adquiridos en ciudad y ruta.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 4. Traslado de camionetas y utilitarios -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.30.jpeg"
+                alt="Traslado de camioneta y moto sobre plancha Auxilios Eandi"
+                loading="lazy"
+                style="object-position: center 50%;"
+                data-fallback-title="Camionetas y utilitarios"
+                data-fallback-sub="Pick-ups, SUVs y utilitarios"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Traslado de camionetas y utilitarios</h3>
+              <p class="service-desc">Traslado adaptado para pick-ups, SUVs y vehículos utilitarios de trabajo o uso particular.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 5. Asistencia en ruta -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.31.jpeg"
+                alt="Dos operarios de Auxilios Eandi realizando asistencia en ruta"
+                loading="lazy"
+                style="object-position: center 25%;"
+                data-fallback-title="Asistencia en ruta"
+                data-fallback-sub="Respaldo en rutas y accesos"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Asistencia en ruta</h3>
+              <p class="service-desc">Respaldo y traslado cuando sufrís un percance en rutas provinciales o accesos a Córdoba.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 6. Traslados programados -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.31 (1).jpeg"
+                alt="Operario asegurando automóvil sobre plancha roja"
+                loading="lazy"
+                style="object-position: center 40%;"
+                data-fallback-title="Traslados programados"
+                data-fallback-sub="Coordinación anticipada"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Traslados programados</h3>
+              <p class="service-desc">Coordinación anticipada de día y horario para llevar tu vehículo a talleres, concesionarias u otros destinos.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 7. Servicios para empresas -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.41.15 (1).jpeg"
+                alt="Equipo de Auxilios Eandi para atención a empresas"
+                loading="lazy"
+                style="object-position: center 20%;"
+                data-fallback-title="Servicios para empresas"
+                data-fallback-sub="Flotas, talleres y concesionarias"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Servicios para empresas</h3>
+              <p class="service-desc">Soluciones de traslado y auxilio para flotas comerciales, talleres mecánicos y concesionarias.</p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+
+          <!-- 8. Transporte de maquinaria y cargas -->
+          <article class="service-card reveal">
+            <div class="service-img-wrap">
+              <img
+                src="WhatsApp Image 2026-12-07 at 12.45.30.jpeg"
+                alt="Transporte de vehículos y cargas en plancha Auxilios Eandi"
+                loading="lazy"
+                style="object-position: center 60%;"
+                data-fallback-title="Maquinaria y cargas"
+                data-fallback-sub="Sujeto a capacidad y disponibilidad"
+              >
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Transporte de maquinaria y cargas</h3>
+              <p class="service-desc">
+                Traslado de equipos, maquinaria liviana y cargas especiales.
+                <span class="service-note">* Sujeto a capacidad y disponibilidad de las unidades.</span>
+              </p>
+              <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Consultar por WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 4: ¿POR QUÉ ELEGIRNOS? (5 VENTAJAS SIN PROMESAS DE TIEMPO)
+         ====================================================================== -->
+    <section class="section section-dark" id="ventajas">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nuestro diferencial</span>
+          <h2 class="section-title">¿POR QUÉ ELEGIRNOS?</h2>
+          <p class="section-subtitle">
+            Trabajamos con seriedad y claridad para que recibas la asistencia que necesitás sin complicaciones.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Atención personalizada</h3>
+            <p>Te escuchamos directamente para entender tu situación y brindarte una respuesta acorde.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Compromiso y responsabilidad</h3>
+            <p>Operamos con cuidado y seriedad en cada carga, sujeción y traslado de tu vehículo.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Coordinación rápida</h3>
+            <p>Comunicación ágil por WhatsApp para organizar el servicio de manera práctica y directa.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </div>
+            <h3>Soluciones para diferentes necesidades</h3>
+            <p>Desde auxilios urbanos hasta traslados programados, particulares o para empresas.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Presupuestos personalizados</h3>
+            <p>Cotizamos cada servicio según tipo de vehículo, distancia y modalidad requerida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 5: ZONAS DE COBERTURA
+         ====================================================================== -->
+    <section class="section" id="cobertura">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Dónde operamos</span>
+          <h2 class="section-title">LLEGAMOS DONDE NOS NECESITÁS</h2>
+          <p class="section-subtitle">
+            Consultanos por disponibilidad según tu ubicación y el destino del traslado.
+          </p>
+        </div>
+
+        <div class="coverage-grid">
+          <!-- Mapa Ilustrativo SVG de Argentina / Córdoba -->
+          <div class="coverage-map-box reveal">
+            <svg viewBox="0 0 320 340" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mapa ilustrativo de Córdoba y Argentina">
+              <path d="M145 20 L185 32 L215 62 L228 105 L210 148 L220 185 L195 225 L168 265 L145 315 L128 310 L122 255 L112 200 L105 145 L115 88 L128 42 Z" fill="#141923" stroke="#334155" stroke-width="2"/>
+              <path d="M142 115 L182 118 L188 165 L152 172 L136 148 Z" fill="rgba(220, 38, 38, 0.28)" stroke="#DC2626" stroke-width="2.5"/>
+              <circle cx="160" cy="142" r="42" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.65"/>
+              <circle cx="160" cy="142" r="78" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 6" opacity="0.35"/>
+              <circle cx="160" cy="142" r="7" fill="#DC2626"/>
+              <circle cx="160" cy="142" r="3" fill="#FFFFFF"/>
+              <rect x="176" y="128" width="114" height="28" rx="6" fill="#0B0E14" stroke="#DC2626" stroke-width="1.2"/>
+              <text x="233" y="146" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle">CÓRDOBA</text>
+              <text x="160" y="295" fill="#64748B" font-family="Inter, sans-serif" font-size="10" font-weight="600" letter-spacing="2" text-anchor="middle">ARGENTINA</text>
+            </svg>
+            <p class="map-caption">Mapa ilustrativo de referencia • Base operativa en Córdoba, Argentina</p>
+          </div>
+
+          <!-- Tarjetas de Cobertura -->
+          <div class="coverage-cards">
+            <div class="coverage-card reveal">
+              <div class="coverage-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h3>Córdoba Capital</h3>
+                <p>Servicios de auxilio vehicular, grúa y traslados dentro de la ciudad de Córdoba y sus accesos principales.</p>
+              </div>
+            </div>
+
+            <div class="coverage-card reveal">
+              <div class="coverage-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              </div>
+              <div>
+                <h3>Interior de Córdoba</h3>
+                <p>Asistencia en ruta y traslados hacia y desde distintas localidades de la provincia de Córdoba, sujetos a coordinación.</p>
+              </div>
+            </div>
+
+            <div class="coverage-card reveal">
+              <div class="coverage-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <div>
+                <h3>Traslados a otras provincias</h3>
+                <p>Realizamos traslados de larga distancia a otras provincias del país cuando son coordinados previamente con nuestro equipo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 6: NUESTROS TRABAJOS (GALERÍA VERTICAL 3:4 CON LAS 7 FOTOS REALES)
+         ====================================================================== -->
+    <section class="section section-light" id="trabajos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Galería real</span>
+          <h2 class="section-title">NUESTROS TRABAJOS</h2>
+          <p class="section-subtitle">
+            Hacé clic en cualquier fotografía para ampliarla y recorrer la galería completa.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Foto 1 -->
+          <div class="gallery-item reveal" data-index="0">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.29.jpeg"
+              alt="Camión plancha de Auxilios Eandi trasladando auto rojo de noche"
+              loading="lazy"
+              data-fallback-title="Traslado nocturno en Córdoba"
+              data-fallback-sub="Unidad plancha Auxilios Eandi"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Traslado nocturno de automóvil en ciudad</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 2 -->
+          <div class="gallery-item reveal" data-index="1">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.30 (1).jpeg"
+              alt="Camión blanco con plancha roja y logo Auxilios Eandi trasladando Peugeot"
+              loading="lazy"
+              data-fallback-title="Servicio de grúa plancha"
+              data-fallback-sub="Traslado seguro de vehículos"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Unidad oficial Auxilios Eandi en traslado urbano</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 3 -->
+          <div class="gallery-item reveal" data-index="2">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.30.jpeg"
+              alt="Traslado combinado de camioneta pick-up y motocicleta"
+              loading="lazy"
+              data-fallback-title="Traslado de camioneta y moto"
+              data-fallback-sub="Plancha adaptada para múltiples cargas"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Traslado de camionetas, utilitarios y motos</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 4 -->
+          <div class="gallery-item reveal" data-index="3">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.31 (1).jpeg"
+              alt="Operario de Auxilios Eandi asegurando vehículo en la plancha roja"
+              loading="lazy"
+              style="object-position: center 30%;"
+              data-fallback-title="Sujeción y carga segura"
+              data-fallback-sub="Operación cuidada paso a paso"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Sujeción y control seguro sobre la plancha</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 5 -->
+          <div class="gallery-item reveal" data-index="4">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.31 (2).jpeg"
+              alt="Operario con remera oficial Auxilios Eandi cargando automóvil"
+              loading="lazy"
+              style="object-position: center 30%;"
+              data-fallback-title="Auxilio vehicular directo"
+              data-fallback-sub="Atención en el lugar del incidente"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Maniobra de carga y auxilio vehicular</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 6 -->
+          <div class="gallery-item reveal" data-index="5">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.45.31.jpeg"
+              alt="Dos integrantes de Auxilios Eandi asistiendo bajo el capot de un vehículo"
+              loading="lazy"
+              style="object-position: center 25%;"
+              data-fallback-title="Asistencia mecánica en ruta"
+              data-fallback-sub="Respaldo técnico en el lugar"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Asistencia en el lugar ante desperfectos</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+
+          <!-- Foto 7 -->
+          <div class="gallery-item reveal" data-index="6">
+            <img
+              src="WhatsApp Image 2026-12-07 at 12.41.15 (1).jpeg"
+              alt="Equipo completo de Auxilios Eandi con indumentaria oscura"
+              loading="lazy"
+              style="object-position: center 20%;"
+              data-fallback-title="Equipo Auxilios Eandi"
+              data-fallback-sub="Compromiso y profesionalismo"
+            >
+            <div class="gallery-overlay">
+              <span class="gallery-caption">Equipo operativo de Auxilios Eandi</span>
+              <span class="gallery-zoom-hint">Clic para ampliar</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="gallery-note">Fotografías reales de nuestras unidades, operarios y traslados realizados en Córdoba.</p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 7: HORARIOS Y ATENCIÓN
+         ====================================================================== -->
+    <section class="section" id="horarios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Información de atención</span>
+          <h2 class="section-title">ESTAMOS PARA AYUDARTE</h2>
+          <p class="section-subtitle">
+            Consultanos por disponibilidad y coordiná tu servicio directamente con nuestro equipo.
+          </p>
+        </div>
+
+        <div class="hours-grid">
+          <div class="hours-card reveal">
+            <div class="hours-icon accent">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Horarios de atención</h3>
+            <p>Consultá nuestra disponibilidad operativa y horarios vigentes antes de coordinar tu traslado o asistencia.</p>
+            <!-- DATO EDITABLE: Reemplazar con el horario oficial confirmado -->
+            <span class="editable-badge">Horario a confirmar / Dato editable</span>
+          </div>
+
+          <div class="hours-card reveal">
+            <div class="hours-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3>Contacto directo por WhatsApp</h3>
+            <p>Escribinos indicando tu ubicación, tipo de vehículo y destino para recibir atención y presupuesto.</p>
+            <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="phone-highlight">
+              +54 9 351 879-7561
+            </a>
+          </div>
+
+          <div class="hours-card reveal">
+            <div class="hours-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Coordinación previa</h3>
+            <p>Para traslados programados, viajes al interior o a otras provincias, te recomendamos reservar y coordinar con anticipación.</p>
+            <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark" style="margin-top: auto;">Coordinar ahora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 8: PREGUNTAS FRECUENTES (7 ITEMS ACORDEÓN)
+         ====================================================================== -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Dudas comunes</span>
+          <h2 class="section-title">PREGUNTAS FRECUENTES</h2>
+          <p class="section-subtitle">
+            Respuestas claras sobre nuestros servicios, cobertura y cómo solicitar asistencia.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Qué servicios realizan?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Realizamos auxilio vehicular, servicio de grúa, traslado de automóviles, camionetas y utilitarios, asistencia en ruta, traslados programados, servicios para empresas y transporte de maquinaria y cargas (sujeto a capacidad y disponibilidad de las unidades).
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Qué vehículos pueden trasladar?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Trasladamos automóviles particulares, camionetas, SUVs y utilitarios. También realizamos transporte de maquinaria y cargas especiales según la capacidad y disponibilidad de nuestras unidades.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo solicito un auxilio?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Hacé clic en cualquiera de los botones de WhatsApp de esta página y envianos tu ubicación actual, el tipo de vehículo y el destino o inconveniente. Nuestro equipo te responderá para confirmar disponibilidad y coordinar el servicio.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Trabajan fuera de Córdoba Capital?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sí. Además de operar en Córdoba Capital, realizamos servicios en el interior de la provincia de Córdoba y traslados a otras provincias cuando son coordinados previamente.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Puedo solicitar un traslado programado?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sí, podés escribirnos por WhatsApp con anticipación para reservar día y horario según tu necesidad, ya sea para llevar un vehículo a un taller, concesionaria o domicilio.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo solicito un presupuesto?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Escribinos por WhatsApp indicando origen, destino, tipo de vehículo y si el mismo rueda o presenta alguna particularidad. Con esos datos te brindamos un presupuesto personalizado.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo me comunico con la empresa?</span>
+              <span class="faq-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Nuestro canal principal de atención es WhatsApp al número +54 9 351 879-7561. Podés iniciar una conversación directa desde cualquier botón de contacto de este sitio web.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECCIÓN 9: CONTACTO FINAL
+         ====================================================================== -->
+    <section class="cta-section" id="contacto">
+      <div class="container">
+        <div class="cta-box reveal">
+          <span class="section-tag">Contacto directo</span>
+          <h2>¿NECESITÁS UN AUXILIO? ESTAMOS PARA AYUDARTE.</h2>
+          <p>
+            Contactanos y contanos qué necesitás. Nuestro equipo te ayudará a coordinar el servicio.
+          </p>
+
+          <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-lg">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.508 2 2.025 6.483 2.025 12.006c0 1.763.46 3.485 1.334 5.002L2 22l5.127-1.344a9.957 9.957 0 0 0 4.904 1.288h.004c5.522 0 10.005-4.483 10.005-10.006S17.553 2 12.031 2zm5.826 14.122c-.247.694-1.434 1.331-1.988 1.412-.511.075-1.174.107-1.894-.122-.437-.139-1-.325-1.718-.635-3.021-1.304-4.994-4.346-5.145-4.547-.15-.201-1.227-1.633-1.227-3.115s.776-2.21 1.052-2.512c.276-.301.602-.377.803-.377s.401.002.577.011c.185.009.433-.07.677.516.251.602.853 2.083.928 2.234.075.151.125.327.025.527-.1.201-.151.326-.301.502-.15.176-.316.393-.452.527-.15.15-.307.313-.132.614.175.301.78 1.287 1.675 2.085 1.151 1.026 2.121 1.344 2.422 1.495.301.15.477.125.652-.075.176-.201.753-.878.953-1.18.201-.301.402-.251.678-.15.276.1 1.756.828 2.057.979.301.15.502.226.577.351.075.126.075.728-.172 1.422z"/></svg>
+            COMUNICATE POR WHATSAPP
+          </a>
+
+          <div class="cta-contact-info">
+            <span>WhatsApp: <strong>+54 9 351 879-7561</strong></span>
+            <span>•</span>
+            <span>Ubicación: <strong>Córdoba, Argentina</strong></span>
+            <span>•</span>
+            <span>Horarios: <strong>A confirmar / Consultar disponibilidad</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       SECCIÓN 10: FOOTER CON LOGOTIPO OFICIAL VECTORIAL
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna 1: Marca -->
+        <div>
+          <a href="#inicio" class="brand-logo" aria-label="Auxilios Eandi">
+            <svg width="210" height="70" viewBox="0 0 360 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Auxilios Eandi">
+              <path d="M165 24 H116 C100 24 92 32 92 46 V64 C92 78 100 86 116 86 H268 V74 H118 C110 74 106 70 106 62 V59 H152 V48 H106 V46 C106 39 110 35 118 35 H165 Z" fill="#DC2626"/>
+              <path d="M134 74 L173 10 L212 74 H195 L173 36 L151 74 Z" fill="#FFFFFF"/>
+              <g transform="translate(142, 86)">
+                <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+                <circle cx="0" cy="0" r="7.5" fill="#07090D"/>
+                <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+                <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+                <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+              </g>
+              <g transform="translate(236, 86)">
+                <circle cx="0" cy="0" r="12" fill="#FFFFFF"/>
+                <circle cx="0" cy="0" r="7.5" fill="#07090D"/>
+                <line x1="0" y1="-7.5" x2="0" y2="7.5" stroke="#FFFFFF" stroke-width="2"/>
+                <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8" stroke="#FFFFFF" stroke-width="2"/>
+                <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8" stroke="#FFFFFF" stroke-width="2"/>
+              </g>
+              <text x="180" y="114" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif" font-weight="800" font-size="16.5" letter-spacing="3.5" text-anchor="middle">AUXILIOS EANDI</text>
+            </svg>
+          </a>
+          <p class="footer-desc">
+            Servicios de auxilio vehicular, grúa, asistencia en ruta y traslado de vehículos con atención personalizada y responsabilidad.
+          </p>
+        </div>
+
+        <!-- Columna 2: Navegación -->
+        <div>
+          <h4 class="footer-title">Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Somos Auxilios Eandi</a></li>
+            <li><a href="#servicios">Nuestros Servicios</a></li>
+            <li><a href="#cobertura">Zonas de Cobertura</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Más info -->
+        <div>
+          <h4 class="footer-title">Información</h4>
+          <ul class="footer-links">
+            <li><a href="#ventajas">¿Por qué elegirnos?</a></li>
+            <li><a href="#trabajos">Nuestros Trabajos</a></li>
+            <li><a href="#horarios">Horarios y Atención</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Contacto -->
+        <div>
+          <h4 class="footer-title">Contacto</h4>
+          <div class="footer-info-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2C6.508 2 2.025 6.483 2.025 12.006c0 1.763.46 3.485 1.334 5.002L2 22l5.127-1.344a9.957 9.957 0 0 0 4.904 1.288h.004c5.522 0 10.005-4.483 10.005-10.006S17.553 2 12.031 2z"/></svg>
+            <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" style="color: #FFFFFF; font-weight: 600;">+54 9 351 879-7561</a>
+          </div>
+          <div class="footer-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <!-- DATO EDITABLE -->
+            <span>Horarios: A confirmar (dato editable)</span>
+          </div>
+          <div class="footer-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Córdoba, Argentina</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Auxilios Eandi. Todos los derechos reservados.</span>
+        <span>Córdoba, Argentina</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BOTÓN FLOTANTE DE WHATSAPP SIEMPRE VISIBLE
+       ======================================================================== -->
+  <a href="https://wa.me/5493518797561" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp a Auxilios Eandi">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.508 2 2.025 6.483 2.025 12.006c0 1.763.46 3.485 1.334 5.002L2 22l5.127-1.344a9.957 9.957 0 0 0 4.904 1.288h.004c5.522 0 10.005-4.483 10.005-10.006S17.553 2 12.031 2zm5.826 14.122c-.247.694-1.434 1.331-1.988 1.412-.511.075-1.174.107-1.894-.122-.437-.139-1-.325-1.718-.635-3.021-1.304-4.994-4.346-5.145-4.547-.15-.201-1.227-1.633-1.227-3.115s.776-2.21 1.052-2.512c.276-.301.602-.377.803-.377s.401.002.577.011c.185.009.433-.07.677.516.251.602.853 2.083.928 2.234.075.151.125.327.025.527-.1.201-.151.326-.301.502-.15.176-.316.393-.452.527-.15.15-.307.313-.132.614.175.301.78 1.287 1.675 2.085 1.151 1.026 2.121 1.344 2.422 1.495.301.15.477.125.652-.075.176-.201.753-.878.953-1.18.201-.301.402-.251.678-.15.276.1 1.756.828 2.057.979.301.15.502.226.577.351.075.126.075.728-.172 1.422z"/></svg>
+    <span>Pedir Auxilio</span>
+  </a>
+
+  <!-- ========================================================================
+       LIGHTBOX PARA GALERÍA DE TRABAJOS
+       ======================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Imagen anterior">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightboxImg">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Imagen siguiente">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT PURO (FALLBACK INTELIGENTE SVG, MENÚ, FAQ, LIGHTBOX, SCROLL)
+       ======================================================================== -->
+  <script>
+    (function () {
+      // Generador de tarjeta SVG elegante de respaldo (solo se activa si el archivo local no existe en el entorno actual)
+      function buildFallbackSvgDataUri(title, subtitle) {
+        const safeTitle = (title || 'AUXILIOS EANDI').replace(/[<>&'"]/g, '');
+        const safeSub = (subtitle || 'Auxilio y Traslado Vehicular').replace(/[<>&'"]/g, '');
+        const svg = `
+          <svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+            <defs>
+              <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#141923"/>
+                <stop offset="100%" stop-color="#0B0E14"/>
+              </linearGradient>
+            </defs>
+            <rect width="600" height="800" fill="url(#bg)"/>
+            <rect x="0" y="0" width="600" height="8" fill="#DC2626"/>
+            <circle cx="300" cy="310" r="145" fill="rgba(220,38,38,0.08)" stroke="rgba(220,38,38,0.28)" stroke-width="2"/>
+            <!-- Logotipo EA AUXILIOS EANDI -->
+            <g transform="translate(120, 235)">
+              <path d="M165 24 H116 C100 24 92 32 92 46 V64 C92 78 100 86 116 86 H268 V74 H118 C110 74 106 70 106 62 V59 H152 V48 H106 V46 C106 39 110 35 118 35 H165 Z" fill="#DC2626"/>
+              <path d="M134 74 L173 10 L212 74 H195 L173 36 L151 74 Z" fill="#FFFFFF"/>
+              <circle cx="142" cy="86" r="11" fill="#FFFFFF"/>
+              <circle cx="142" cy="86" r="6" fill="#0B0E14"/>
+              <circle cx="236" cy="86" r="11" fill="#FFFFFF"/>
+              <circle cx="236" cy="86" r="6" fill="#0B0E14"/>
+              <text x="180" y="116" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" font-size="16" letter-spacing="3.5" text-anchor="middle">AUXILIOS EANDI</text>
+            </g>
+            <!-- Título de la tarjeta -->
+            <rect x="60" y="495" width="480" height="145" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+            <text x="300" y="555" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="24" text-anchor="middle">${safeTitle}</text>
+            <text x="300" y="592" fill="#FCA5A5" font-family="Arial, sans-serif" font-weight="600" font-size="16" text-anchor="middle">${safeSub}</text>
+            <text x="300" y="745" fill="#64748B" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Córdoba • Argentina</text>
+          </svg>
+        `.trim();
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+      }
+
+      // Asignar manejo onerror a todas las imágenes con atributo data-fallback-title
+      function attachImageFallbacks() {
+        const images = document.querySelectorAll('img[data-fallback-title]');
+        images.forEach((img) => {
+          const applyFallback = () => {
+            if (img.dataset.fallbackApplied === 'true') return;
+            img.dataset.fallbackApplied = 'true';
+            img.src = buildFallbackSvgDataUri(
+              img.getAttribute('data-fallback-title'),
+              img.getAttribute('data-fallback-sub')
+            );
+          };
+          img.addEventListener('error', applyFallback);
+          if (img.complete && img.naturalWidth === 0) {
+            applyFallback();
+          }
+        });
+      }
+
+      attachImageFallbacks();
+
+      document.addEventListener('DOMContentLoaded', () => {
+        // 1. Año actual en el footer
+        const yearEl = document.getElementById('currentYear');
+        if (yearEl) {
+          yearEl.textContent = new Date().getFullYear();
+        }
+
+        // 2. Sombra en Header al hacer scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 30) {
+            header.classList.add('scrolled');
+          } else {
+            header.classList.remove('scrolled');
+          }
+        }, { passive: true });
+
+        // 3. Menú Hamburguesa Responsive
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const closeMenu = () => {
+          menuToggle.classList.remove('active');
+          navMenu.classList.remove('active');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        };
+
+        menuToggle.addEventListener('click', () => {
+          const isOpen = navMenu.classList.toggle('active');
+          menuToggle.classList.toggle('active');
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        navLinks.forEach((link) => {
+          link.addEventListener('click', closeMenu);
+        });
+
+        // 4. Preguntas Frecuentes (Acordeón)
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach((item) => {
+          const btn = item.querySelector('.faq-question');
+          const answer = item.querySelector('.faq-answer');
+
+          btn.addEventListener('click', () => {
+            const isActive = item.classList.contains('active');
+
+            faqItems.forEach((otherItem) => {
+              otherItem.classList.remove('active');
+              otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+              otherItem.querySelector('.faq-answer').style.maxHeight = null;
+            });
+
+            if (!isActive) {
+              item.classList.add('active');
+              btn.setAttribute('aria-expanded', 'true');
+              answer.style.maxHeight = answer.scrollHeight + 'px';
+            }
+          });
+        });
+
+        // 5. Galería con Lightbox
+        const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const lightboxPrev = document.getElementById('lightboxPrev');
+        const lightboxNext = document.getElementById('lightboxNext');
+
+        let currentIndex = 0;
+
+        const updateLightbox = (index) => {
+          const item = galleryItems[index];
+          const img = item.querySelector('img');
+          const caption = item.querySelector('.gallery-caption');
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightboxCaption.textContent = caption ? caption.textContent : img.alt;
+        };
+
+        const openLightbox = (index) => {
+          currentIndex = index;
+          updateLightbox(currentIndex);
+          lightbox.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        };
+
+        const closeLightbox = () => {
+          lightbox.classList.remove('active');
+          document.body.style.overflow = '';
+        };
+
+        const showPrev = () => {
+          currentIndex = (currentIndex - 1 + galleryItems.length) % galleryItems.length;
+          updateLightbox(currentIndex);
+        };
+
+        const showNext = () => {
+          currentIndex = (currentIndex + 1) % galleryItems.length;
+          updateLightbox(currentIndex);
+        };
+
+        galleryItems.forEach((item, index) => {
+          item.addEventListener('click', () => openLightbox(index));
+        });
+
+        lightboxClose.addEventListener('click', closeLightbox);
+        lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); showPrev(); });
+        lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); showNext(); });
+
+        lightbox.addEventListener('click', (e) => {
+          if (e.target === lightbox) {
+            closeLightbox();
+          }
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (!lightbox.classList.contains('active')) return;
+          if (e.key === 'Escape') closeLightbox();
+          if (e.key === 'ArrowLeft') showPrev();
+          if (e.key === 'ArrowRight') showNext();
+        });
+
+        // 6. Animaciones suaves al desplazarse
+        const revealElements = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -30px 0px'
+          });
+
+          revealElements.forEach((el) => revealObserver.observe(el));
+        } else {
+          revealElements.forEach((el) => el.classList.add('visible'));
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
